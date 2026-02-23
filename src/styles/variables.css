@@ -1,0 +1,9 @@
+/* Custom CSS variables for agriculture theme */
+:root {
+  --color-primary: #2d5016;
+  --color-primary-dark: #1e3510;
+  --color-primary-light: #4a7c23;
+  --color-earth: #8b7355;
+  --color-earth-light: #a0826d;
+  --color-cream: #f5f0e8;
+}
